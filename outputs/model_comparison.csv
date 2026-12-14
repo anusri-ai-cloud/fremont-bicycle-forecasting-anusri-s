@@ -1,0 +1,11 @@
+,MAE,RMSE,WAPE %,Winter MAE,Better than baseline %
+Holt-Winters,577.1,787.6,16.9,522.3,25.3
+Ensemble (Ridge+GB+HW),597.8,770.0,17.5,527.6,22.6
+SARIMAX,639.3,800.8,18.7,525.9,17.2
+4-week average,646.2,860.3,18.9,621.3,16.3
+Random forest,650.3,842.8,19.1,574.2,15.8
+Gradient boosting,651.1,854.1,19.1,552.6,15.7
+Extra trees,651.7,839.5,19.1,563.6,15.6
+K-nearest neighbours,680.8,853.4,20.0,557.5,11.8
+Ridge regression,719.6,881.9,21.1,618.7,6.8
+Seasonal naive (baseline),772.2,1048.7,22.6,669.6,0.0
